@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière - Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="#" class="logo" onclick="showPage('all'); return false;">
+            Lumière<span>.</span>
+        </a>
+
+        <p class="menu-label">MENU</p>
+
+        <nav class="side-menu">
+            <button class="side-link active" data-page="all">
+                <span>⌂</span> All Photos
+            </button>
+
+            <button class="side-link" data-page="explore">
+                <span>⌕</span> Explore
+            </button>
+
+            <button class="side-link" data-page="albums">
+                <span>▦</span> Albums
+            </button>
+
+            <button class="side-link" data-page="favorites">
+                <span>♡</span> Favorites
+            </button>
+
+            <button class="side-link" data-page="trash">
+                <span>♧</span> Recently Deleted
+            </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile-circle">L</div>
+            <div>
+                <h4>My Gallery</h4>
+                <p>Your personal space</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="mobile-logo">Lumière<span>.</span></div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="search" id="searchInput" placeholder="Search your photos...">
+            </div>
+
+            <label for="uploadInput" class="upload-btn">
+                ＋ Upload Photos
+            </label>
+
+            <input type="file" id="uploadInput" accept="image/*" multiple hidden>
+        </header>
+
+        <div class="page-content">
+
+            <!-- ALL PHOTOS -->
+            <section id="allSection" class="page-section">
+
+                <div class="welcome">
+                    <p class="eyebrow">YOUR PERSONAL PHOTO SPACE</p>
+                    <h1>Every picture tells a <span>story.</span></h1>
+                    <p>Collect your beautiful memories in one place.</p>
+                </div>
+
+                <div class="category-nav">
+                    <button class="category active" data-category="All Photos">All Photos</button>
+                    <button class="category" data-category="Nature">Nature</button>
+                    <button class="category" data-category="Travel">Travel</button>
+                    <button class="category" data-category="People">People</button>
+                    <button class="category" data-category="Architecture">Architecture</button>
+                    <button class="category" data-category="Other">Other</button>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR COLLECTION</p>
+                        <h2 id="pageTitle">All Photos</h2>
+                    </div>
+                    <span id="photoCount">0 photos</span>
+                </div>
+
+                <div id="photoGrid" class="photo-grid"></div>
+
+            </section>
+
+            <!-- EXPLORE -->
+            <section id="exploreSection" class="page-section" hidden>
+                <div class="page-heading">
+                    <p class="eyebrow">DISCOVER SOMETHING BEAUTIFUL</p>
+                    <h1>Explore <span>Collections.</span></h1>
+                    <p>Find inspiration from every category.</p>
+                </div>
+
+                <div id="exploreGrid" class="explore-grid"></div>
+            </section>
+
+            <!-- ALBUMS -->
+            <section id="albumsSection" class="page-section" hidden>
+                <div class="page-heading">
+                    <p class="eyebrow">YOUR PHOTO COLLECTIONS</p>
+                    <h1>Your <span>Albums.</span></h1>
+                    <p>All your memories, beautifully organized.</p>
+                </div>
+                <div id="albumGrid" class="album-grid"></div>
+            </section>
+
+            <!-- FAVORITES -->
+            <section id="favoritesSection" class="page-section" hidden>
+                <div class="page-heading">
+                    <p class="eyebrow">YOUR MOST LOVED MEMORIES</p>
+                    <h1>Favorite <span>Moments.</span></h1>
+                </div>
+                <div id="favoriteGrid" class="photo-grid"></div>
+            </section>
+
+            <!-- TRASH -->
+            <section id="trashSection" class="page-section" hidden>
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">DELETED PHOTOS</p>
+                        <h1>Recently Deleted</h1>
+                    </div>
+                    <button id="emptyTrash" class="danger-btn">Empty Trash</button>
+                </div>
+                <div id="trashGrid" class="photo-grid"></div>
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- PHOTO VIEWER -->
+<div class="viewer" id="viewer">
+    <button class="close-viewer" id="closeViewer">×</button>
+    <button class="viewer-arrow previous" id="previousPhoto">‹</button>
+
+    <div class="viewer-content">
+        <img id="viewerImage" src="" alt="Selected photo">
+        <h3 id="viewerTitle"></h3>
+        <div id="viewerActions" class="viewer-actions"></div>
+    </div>
+
+    <button class="viewer-arrow next" id="nextPhoto">›</button>
+</div>
+
+<div id="toastContainer" class="toast-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
