@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavender Smart Calculator | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header class="top-header">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <div>
+                    <h1>Lavender Calc</h1>
+                    <p>Your little smart calculator</p>
+                </div>
+            </div>
+
+            <button id="themeToggle" class="icon-button" title="Change theme">
+                ☾
+            </button>
+        </header>
+
+        <section class="calculator-card">
+
+            <div class="display">
+                <div class="display-top">
+                    <span>YOUR CALCULATION</span>
+                    <button id="copyButton" class="copy-button" title="Copy result">
+                        Copy ↗
+                    </button>
+                </div>
+
+                <div id="previousOperand" class="previous-operand"></div>
+                <div id="currentOperand" class="current-operand">0</div>
+                <div id="statusMessage" class="status-message">Ready to calculate ✨</div>
+            </div>
+
+            <div class="buttons">
+
+                <button class="function" data-action="clear">AC</button>
+                <button class="function" data-action="delete">⌫</button>
+                <button class="function" data-action="percent">%</button>
+                <button class="operator" data-operator="÷">÷</button>
+
+                <button data-number="7">7</button>
+                <button data-number="8">8</button>
+                <button data-number="9">9</button>
+                <button class="operator" data-operator="×">×</button>
+
+                <button data-number="4">4</button>
+                <button data-number="5">5</button>
+                <button data-number="6">6</button>
+                <button class="operator" data-operator="−">−</button>
+
+                <button data-number="1">1</button>
+                <button data-number="2">2</button>
+                <button data-number="3">3</button>
+                <button class="operator" data-operator="+">+</button>
+
+                <button class="function" data-action="sign">+/-</button>
+                <button data-number="0">0</button>
+                <button data-number=".">.</button>
+                <button class="equals" data-action="calculate">=</button>
+
+            </div>
+
+        </section>
+
+        <section class="history-card">
+
+            <div class="history-heading">
+                <div>
+                    <h2>Calculation History</h2>
+                    <p>Your recent calculations</p>
+                </div>
+
+                <button id="clearHistory" class="clear-history">
+                    Clear All
+                </button>
+            </div>
+
+            <div id="historyList" class="history-list">
+                <p class="empty-history">Your calculations will appear here.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with ♡ | CodeAlpha Frontend Project</p>
+        </footer>
+
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
