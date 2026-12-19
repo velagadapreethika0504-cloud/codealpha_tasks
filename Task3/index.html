@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preethika | Frontend Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Preethika<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Preethika</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p class="hero-description">
+                I create beautiful, responsive and user-friendly websites
+                using modern frontend technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:velagadapreethika0504@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">
+                <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="floating-card">
+                <i class="fas fa-code"></i>
+                Frontend Developer
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-icon">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+
+            <div class="about-text">
+                <h3>Passionate Frontend Developer</h3>
+
+                <p>
+                    Hello! I'm Preethika, an aspiring frontend developer
+                    interested in creating attractive and interactive websites.
+                    I enjoy transforming ideas into simple and useful digital
+                    experiences.
+                </p>
+
+                <p>
+                    I work with HTML, CSS and JavaScript to build responsive
+                    websites. I continuously learn new technologies and improve
+                    my development skills by creating practical projects.
+                </p>
+
+                <div class="about-details">
+                    <p><strong>Name:</strong> Preethika</p>
+                    <p><strong>Role:</strong> Frontend Developer</p>
+                    <p><strong>Email:</strong> velagadapreethika0504@gmail.com</p>
+                    <p><strong>Focus:</strong> Web Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+        <div class="section-heading">
+            <p>WHAT I WORK WITH</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5 html-icon"></i>
+                <h3>HTML5</h3>
+                <p>Building structured web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-css3-alt css-icon"></i>
+                <h3>CSS3</h3>
+                <p>Creating beautiful and responsive designs.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-js js-icon"></i>
+                <h3>JavaScript</h3>
+                <p>Adding interactive website features.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-github github-icon"></i>
+                <h3>Git & GitHub</h3>
+                <p>Managing and sharing project code.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-mobile-alt mobile-icon"></i>
+                <h3>Responsive Design</h3>
+                <p>Designing for mobile and desktop.</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-palette design-icon"></i>
+                <h3>UI Design</h3>
+                <p>Creating clean user interfaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-image grocery-image">
+                    <i class="fas fa-shopping-basket"></i>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-label">WEB DEVELOPMENT</span>
+                    <h3>Online Groceries</h3>
+
+                    <p>
+                        A grocery shopping website featuring product displays,
+                        categories, shopping cart and user-friendly navigation.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#" class="project-link" data-project="Online Groceries">
+                        Project Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image gallery-image">
+                    <i class="fas fa-images"></i>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-label">FRONTEND PROJECT</span>
+                    <h3>Photo Gallery</h3>
+
+                    <p>
+                        An interactive photo gallery with image categories,
+                        favorites and recently deleted photos.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#" class="project-link" data-project="Photo Gallery">
+                        Project Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image calculator-image">
+                    <i class="fas fa-calculator"></i>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-label">JAVASCRIPT PROJECT</span>
+                    <h3>Calculator</h3>
+
+                    <p>
+                        A simple interactive calculator with a clean interface
+                        for performing basic mathematical calculations.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#" class="project-link" data-project="Calculator">
+                        Project Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- RESUME -->
+    <section class="section resume" id="resume">
+        <div class="resume-box">
+            <div class="resume-icon">
+                <i class="fas fa-file-alt"></i>
+            </div>
+
+            <p>MY PROFESSIONAL PROFILE</p>
+            <h2>My <span>Resume</span></h2>
+
+            <p class="resume-description">
+                Want to know more about my education, skills and experience?
+                View my resume.
+            </p>
+
+            <a href="resume.pdf" class="btn primary-btn" target="_blank">
+                <i class="fas fa-download"></i> View / Download Resume
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <div class="section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's work together!</h3>
+
+                <p>
+                    Have a project idea or want to connect?
+                    Feel free to send me an email.
+                </p>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:velagadapreethika0504@gmail.com">
+                            velagadapreethika0504@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                            Visit GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <input type="text" id="subject" placeholder="Subject" required>
+                <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+
+                <p class="form-note">
+                    This frontend-only form opens your email application.
+                </p>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Preethika. Designed with <i class="fas fa-heart"></i></p>
+    <a href="#home" class="back-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
